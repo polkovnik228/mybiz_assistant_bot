@@ -4,6 +4,7 @@
 ## Название: MyBiz Assistant Bot
 
 ## Тип: Telegram-бот
+Ссылка на бота в Telegram: https://t.me/biz_assistant_alpha_bot
 
 ## Описание:
 
